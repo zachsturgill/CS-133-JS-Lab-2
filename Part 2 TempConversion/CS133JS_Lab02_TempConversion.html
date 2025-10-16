@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Written by Zach Sturgill, 10/15/25 -->
+    <meta charset="UTF-8" />
+    <script src="Lab02_TempConversion.js"></script>
+    <title>Lab 2 Part 2</title>
+</head>
+
+<body>
+    <header>
+        <h1>CS 133JS, Lab 2, Part 2 - Temperature Conversion</h1>
+    </header>
+
+    <h3>Fahrenheit to Celsius</h3>
+    Enter the temperature in degrees Fahrenheit &nbsp;
+    <input id="fahrenheit"><button onclick="doConvertTempFtoC()">Enter</button>
+    <span id="tempCelsius"></span><br>
+    <script>
+        function doConvertTempFtoC() {
+            let degreesFahrenheit = document.getElementById("fahrenheit").value;
+            let result = null;
+            result = convertTempFtoC(degreesFahrenheit);
+            document.getElementById("tempCelsius").innerHTML = result;
+        }
+    </script>
+
+    <h3>Celsius to Fahrenheit</h3>
+    Enter the temperature in degrees Celsius &nbsp;
+    <input id="celsius"><button onclick="doConvertTempCtoF()">Enter</button>
+    <span id="tempFahrenheit"></span><br>
+    <script>
+        function doConvertTempCtoF() 
+        {
+            let degreesCelsius = document.getElementById("celsius").value;
+            let result = null;
+            result = convertTempCtoF(degreesCelsius);
+            document.getElementById("tempFahrenheit").innerHTML = result;
+        }
+    </script>
+    
+</body>
+
+</html>

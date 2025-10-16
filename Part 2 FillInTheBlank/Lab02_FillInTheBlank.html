@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Written by Zach Sturgill, 10/15/2025 -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="Lab02_FillInTheBlank.js"></script>
+    <title>Lab 2 Part 2</title>
+</head>
+<body>
+    <header>
+        <h1>CS 133JS, Lab 2, Part 2 - Fill in the Blank</h1>
+    </header>
+
+    <h2>Sentences</h2>
+
+    <h3>1. Oregon's Largest City</h3>
+    <input id="oregonInput"><button onclick="doOregonSentence()">Enter</button> is the largest city in Oregon.
+    <br><span id="oregonOutput"></span><br>
+    <script>
+        function doOregonSentence() {
+            let answer = document.getElementById("oregonInput").value;
+            let result = null; // Initialize variable
+            result = checkSentence(answer, ANSWER_1);
+            document.getElementById("oregonOutput").innerHTML = result;
+        }
+    </script>
+
+    <h3>2. Cell Biology</h3>
+    <input id="cellInput"><button onclick="doCellSentence()">Enter</button> is the powerhouse of the cell.
+    <br><span id="cellOutput"></span><br>
+    <script>
+        function doCellSentence() {
+            let answer = document.getElementById("cellInput").value;
+            let result = null; // Initialize variable
+            result = checkSentence(answer, ANSWER_2);
+            document.getElementById("cellOutput").innerHTML = result;
+        }
+    </script>
+
+    <h3>3. Alphabet Length</h3>
+    There are <input id="ABCsInput"><button onclick="doABCsSentence()">Enter</button> letters in the english alphabet.
+    <br><span id="ABCsOutput"></span><br>
+    <script>
+        function doABCsSentence() {
+            let answer = document.getElementById("ABCsInput").value;
+            let result = null; // Initialize variable
+            result = checkSentence(answer, ANSWER_3);
+            document.getElementById("ABCsOutput").innerHTML = result;
+        }
+    </script>
+
+    <h3>4. Square Root</h3>
+    The square root of <input id="sqrtInput"><button onclick="doSqrtSentence()">Enter</button> is 8.
+    <br><span id="sqrtOutput"></span><br>
+    <script>
+        function doSqrtSentence() {
+            let answer = document.getElementById("sqrtInput").value;
+            let result = null; // Initialize variable
+            result = checkSentence(answer, ANSWER_4);
+            document.getElementById("sqrtOutput").innerHTML = result;
+        }
+    </script>
+
+    <h3>5. Water Fact Check</h3>
+    True or False: Should you drink at least 64oz of water per day? <input id="waterInput"><button onclick="doWaterSentence()">Enter</button>
+    <br><span id="waterOutput"></span><br>
+    <script>
+        function doWaterSentence() {
+            let answer = document.getElementById("waterInput").value;
+            let result = null; // Initialize variable
+            result = checkSentence(answer, ANSWER_5);
+            document.getElementById("waterOutput").innerHTML = result;
+        }
+    </script>
+
+    <h3>6. Trick Question</h3>
+    True or False: Every year has 365 days. <input id="trickInput"><button onclick="doTrickSentence()">Enter</button> 
+    <br><span id="trickOutput"></span><br>
+    <script>
+        function doTrickSentence() {
+            let answer = document.getElementById("trickInput").value;
+            let result = null; // Initialize variable
+            result = checkSentence(answer, ANSWER_6);
+            if (answer.toLowerCase() !== String(ANSWER_6))
+            {
+                // console.log(answer.toLowerCase(), ANSWER_6); // debug
+                result += "<br>Hint: What about leap years?<br>";
+            }
+            document.getElementById("trickOutput").innerHTML = result;
+            
+        }
+    </script>
+
+    <h3>7. JavaScript Logical Operators</h3>
+    In JavaScript, the logical operator for AND is <input id="operatorInput1">. The logical operator for OR is <input id="operatorInput2"><button onclick="doOperatorSentence()">Enter</button>.
+    <br><span id="operatorOutput"></span><br>
+    <script>
+        function doOperatorSentence() {
+            let answer1 = document.getElementById("operatorInput1").value;
+            let answer2 = document.getElementById("operatorInput2").value;
+            let result = null; // Initialize variable
+            result = checkSentence(answer1 + answer2, ANSWER_7 + ANSWER_8);
+            document.getElementById("operatorOutput").innerHTML = result;
+        }
+    </script>
+</body>
+</html>
